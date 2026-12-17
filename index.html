@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GramaLearn - Digital Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🌱 GramaLearn</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#roles">Our Team</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h1>Learn, Play, Explore & Grow!</h1>
+        <p>Welcome to GramaLearn - Learning made easy and enjoyable.</p>
+        <p>Education for every child, everywhere.</p>
+
+        <div class="language">
+            <h3>Select Your Language</h3>
+            <button onclick="changeLanguage('English')">English</button>
+            <button onclick="changeLanguage('Kannada')">ಕನ್ನಡ</button>
+        </div>
+    </section>
+
+    <!-- Class Selection -->
+    <section class="container">
+        <h2>Choose Your Class</h2>
+        <select id="classSelect">
+            <option value="">Select Class</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <option>Class 4</option>
+            <option>Class 5</option>
+        </select>
+        <button onclick="selectClass()">Continue Learning</button>
+    </section>
+
+    <!-- Subjects -->
+    <section class="container" id="subjects">
+        <h2>Explore Your Subjects 📚</h2>
+
+        <div class="subject-list">
+            <div class="subject">
+                <h3>🔢 Mathematics</h3>
+                <p>Learn numbers, shapes and calculations.</p>
+                <button onclick="openSubject('Mathematics')">Start Learning</button>
+            </div>
+
+            <div class="subject">
+                <h3>🔬 Science</h3>
+                <p>Explore plants, animals and nature.</p>
+                <button onclick="openSubject('Science')">Start Learning</button>
+            </div>
+
+            <div class="subject">
+                <h3>📖 English</h3>
+                <p>Improve your reading and vocabulary.</p>
+                <button onclick="openSubject('English')">Start Learning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="container" id="roles">
+        <h2>Who Are You?</h2>
+
+        <div class="subject-list">
+            <div class="subject">
+                <h3>🎓 Student</h3>
+                <p>Learn lessons, play games and take quizzes.</p>
+                <button onclick="openRole('Student')">Student</button>
+            </div>
+
+            <div class="subject">
+                <h3>👩‍🏫 Teacher</h3>
+                <p>Manage lessons and learning activities.</p>
+                <button onclick="openRole('Teacher')">Teacher</button>
+            </div>
+
+            <div class="subject">
+                <h3>🤝 Mentor</h3>
+                <p>Guide students and monitor their progress.</p>
+                <button onclick="openRole('Mentor')">Mentor</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🌱 GramaLearn</h3>
+        <p>Learn Today, Shine Tomorrow!</p>
+        <p>© 2026 GramaLearn. Educational Community Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
